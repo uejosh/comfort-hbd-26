@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#7c3aed">
+  <title>🎂 Comfort Happy Birthday!</title>
+  <meta name="description" content="A special birthday surprise just for you!">
+
+  <!-- Preload critical assets -->
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="preload" href="main.js" as="script">
+
+  <!-- Google Fonts: Playfair Display (message body) + Dancing Script (captions) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap">
+
+  <!-- Swiper CSS (lightweight slider) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Favicon (emoji-based) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================
+       PARTICLES CANVAS — floating sparkles layer
+       ============================================ -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- ============================================
+       LANDING SCREEN — gift box + prompt
+       ============================================ -->
+  <section id="landing" class="screen active" role="main">
+    <div class="landing-content">
+      <!-- Floating decorative elements -->
+      <div class="floating-emojis" aria-hidden="true">
+        <span class="float-emoji" style="--delay: 0s; --x: 10%;">✨</span>
+        <span class="float-emoji" style="--delay: 1.2s; --x: 30%;">🎈</span>
+        <span class="float-emoji" style="--delay: 0.6s; --x: 55%;">💖</span>
+        <span class="float-emoji" style="--delay: 1.8s; --x: 75%;">🌟</span>
+        <span class="float-emoji" style="--delay: 0.3s; --x: 90%;">🎉</span>
+      </div>
+
+      <h1 class="landing-title">You Have a Birthday Gift!</h1>
+
+      <!-- Gift Box (CSS-only illustration) -->
+      <button id="gift-box" class="gift-box" aria-label="Open your birthday gift" tabindex="0">
+        <!-- Gift box lid — animates upward on open -->
+        <div class="gift-lid">
+          <div class="gift-lid-top"></div>
+          <div class="gift-lid-ribbon"></div>
+        </div>
+        <!-- Gift box base -->
+        <div class="gift-base">
+          <div class="gift-base-ribbon"></div>
+        </div>
+        <!-- Glow effect behind box -->
+        <div class="gift-glow" aria-hidden="true"></div>
+      </button>
+
+      <p class="landing-prompt">Tap to open your birthday gift 🎁</p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CELEBRATION SCREEN — message + slideshow
+       ============================================ -->
+  <section id="celebration" class="screen" role="main" aria-live="polite">
+
+    <!-- Birthday message that fades in first -->
+    <div id="birthday-message" class="birthday-message">
+      <div class="message-sparkle" aria-hidden="true">🎊🎊</div>
+      <h2 class="message-title">Happy Birthday Comfort! 🎂</h2>
+      <p class="message-body">
+        Wishing you the most amazing year ahead filled with 
+        love, laughter, and all the beautiful things you deserve. 
+        Here's a little walk down memory lane…
+      </p>
+      <div class="message-sparkle" aria-hidden="true">👇</div>
+    </div>
+
+    <!-- Slideshow -->
+    <div id="slideshow-container" class="slideshow-container">
+      <div class="swiper" id="birthday-swiper">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/photo-1.jpg" alt="Birthday memory photo 1" class="slide-img">
+              <p class="slide-caption">Cherished moments 💕</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/photo-2.jpg" alt="Birthday memory photo 2" class="slide-img">
+              <p class="slide-caption">Good times 🌸</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/photo-3.jpg" alt="Birthday memory photo 3" class="slide-img">
+              <p class="slide-caption">Making memories ✨</p>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/photo-4.jpg" alt="Birthday memory photo 4" class="slide-img">
+              <p class="slide-caption">Beautiful smiles 😊</p>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/photo-5.jpg" alt="Birthday memory photo 5" class="slide-img">
+              <p class="slide-caption">Unforgettable 💫</p>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/photo-6.jpg" alt="Birthday memory photo 6" class="slide-img">
+              <p class="slide-caption">Forever grateful 🙏</p>
+            </div>
+          </div>
+
+          <!-- Throwback slides -->
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/throwback/pelu-bd-01.png" alt="Throwback birthday photo 1" class="slide-img">
+              <p class="slide-caption">Throwback! 📸</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/throwback/pelu-bd-03.png" alt="Throwback birthday photo 2" class="slide-img">
+              <p class="slide-caption">Through the years 🎞️</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="slide-inner">
+              <img loading="lazy" src="Images/throwback/pelu-bd-07.png" alt="Throwback birthday photo 3" class="slide-img">
+              <p class="slide-caption">Always celebrating you 🥳</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Swiper navigation & pagination -->
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev" aria-label="Previous photo"></div>
+        <div class="swiper-button-next" aria-label="Next photo"></div>
+      </div>
+    </div>
+
+    <!-- Closing message after slideshow -->
+    <div id="closing-message" class="closing-message">
+      <p>Made with love by TheJosh 💝</p>
+    </div>
+
+    <!-- Secret message button (visible) -->
+    <button id="secret-msg-btn" class="secret-msg-btn" aria-label="Reveal a secret message">
+      🤫 Tap for a secret message
+    </button>
+
+    <!-- Replay button -->
+    <button id="replay-btn" class="replay-btn" aria-label="Replay celebration">
+      🔄 Replay
+    </button>
+  </section>
+
+  <!-- ============================================
+       AUDIO — only plays after user interaction
+       ============================================ -->
+  <audio id="bg-music" loop preload="none">
+    <!-- Replace with your birthday music file -->
+    <source src="assets/audio/birthday-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Mute/Unmute toggle (persistent) -->
+  <button id="sound-toggle" class="sound-toggle" aria-label="Toggle sound" title="Toggle sound">
+    <span class="sound-on">🔊</span>
+    <span class="sound-off">🔇</span>
+  </button>
+
+  <!-- ============================================
+       SECRET: Long-press easter egg overlay
+       ============================================ -->
+  <div id="easter-egg" class="easter-egg" role="dialog" aria-hidden="true">
+    <div class="easter-egg-content">
+      <p class="easter-egg-text">
+        🤫 Secret message:<br>
+        <strong>You are an amazing human, one of a kind. It's a blessing to have you. Thank You For Being You!! <br> ~ TheJosh.</strong>
+      </p>
+      <button class="easter-egg-close" aria-label="Close secret message">✕</button>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- canvas-confetti -->
+  <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <!-- Main app script -->
+  <script defer src="main.js"></script>
+</body>
+</html>
