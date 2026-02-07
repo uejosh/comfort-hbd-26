@@ -1,0 +1,150 @@
+<mjml>
+  <mj-head>
+    <mj-title>Happy Birthday! 🎂</mj-title>
+    <mj-preview>You have a birthday surprise waiting for you… 🎁</mj-preview>
+
+    <mj-font name="Playfair Display"
+             href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" />
+    <mj-font name="Dancing Script"
+             href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap" />
+
+    <mj-attributes>
+      <mj-all font-family="'Segoe UI', system-ui, -apple-system, sans-serif" />
+      <mj-text font-size="16px" line-height="1.7" color="#1e1b4b" />
+      <mj-section padding="0" />
+    </mj-attributes>
+
+    <mj-style>
+      a { color: #7c3aed; text-decoration: none; }
+      .body-bg { background: linear-gradient(135deg, #a855f7, #ec4899, #f59e0b, #06b6d4, #6366f1); }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#a855f7" css-class="body-bg" width="600px">
+
+    <!-- Top sparkle accent bar -->
+    <mj-section background-color="#a855f7" padding="30px 0 10px">
+      <mj-column>
+        <mj-text align="center" font-size="28px" padding="0">
+          ✨ 🎈 💖 🌟 🎉
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Main card -->
+    <mj-section padding="0 20px 20px">
+      <mj-column background-color="#ffffffE0" border-radius="24px" padding="36px 30px 32px"
+                 css-class="card"
+                 inner-background-color="#ffffffE0">
+
+        <!-- Title -->
+        <mj-text align="center" padding="0 0 6px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="32px" font-weight="700"
+                 color="#7c3aed">
+          Happy Birthday! 🎂
+        </mj-text>
+
+        <mj-divider border-width="2px"
+                    border-color="#f472b6"
+                    padding="8px 80px 20px" />
+
+        <!-- Greeting -->
+        <mj-text padding="0 0 16px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="17px" font-style="italic"
+                 color="#1e1b4b">
+          Dear,
+        </mj-text>
+
+        <mj-text padding="0 0 16px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="18px" font-weight="600"
+                 color="#ec4899">
+          Happy Birthday ❤️
+        </mj-text>
+
+        <!-- Body paragraphs -->
+        <mj-text padding="0 0 16px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="15px" line-height="1.8"
+                 color="#1e1b4b">
+          Today is all about celebrating you — your smile, your kindness, your unwaving resolution, your strength, and the things you do that make everyone around you better every single day. I'm so grateful for having you in my corner.
+        </mj-text>
+
+        <mj-text padding="0 0 16px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="15px" line-height="1.8"
+                 color="#1e1b4b">
+          You deserve joy, colour, laughter, and a whole lot of love — not just today, but always. So I made something small and special for you… a little token to appreciate the awesomeness that you are.
+        </mj-text>
+
+        <mj-text padding="0 0 20px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="15px" line-height="1.8"
+                 color="#1e1b4b">
+          Whenever you're ready, open your gift and step into your birthday surprise 👇
+        </mj-text>
+
+        <!-- Gift GIF -->
+        <mj-image src="https://res.cloudinary.com/thejm/image/upload/v1770450101/Gift_box.gif"
+                  alt="Open your birthday gift!"
+                  width="220px"
+                  padding="0 0 16px"
+                  border-radius="16px"
+                  href="https://dub.sh/9lkqO2y" />
+
+        <!-- CTA Button -->
+        <mj-button background-color="#7c3aed"
+                   color="#ffffff"
+                   font-family="'Segoe UI', system-ui, sans-serif"
+                   font-size="16px" font-weight="700"
+                   border-radius="50px"
+                   inner-padding="14px 40px"
+                   padding="4px 0 28px"
+                   href="https://dub.sh/9lkqO2y">
+          🎁 Open Your Gift
+        </mj-button>
+
+        <mj-divider border-width="1px"
+                    border-color="#ede9fe"
+                    padding="0 40px 20px" />
+
+        <!-- Closing paragraphs -->
+        <mj-text padding="0 0 16px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="15px" line-height="1.8"
+                 color="#1e1b4b">
+          Thank you for being you. Thank you for being part of my life. And thank you for making ordinary days feel extraordinary just by being there.
+        </mj-text>
+
+        <mj-text padding="0 0 6px"
+                 font-family="'Playfair Display', Georgia, serif"
+                 font-size="16px" font-weight="600"
+                 color="#ec4899">
+          Happy Birthday Dear.<br />
+          I hope today makes you feel as loved as you truly are.
+        </mj-text>
+
+        <mj-text padding="16px 0 0"
+                 font-family="'Dancing Script', cursive"
+                 font-size="20px" font-weight="700"
+                 color="#7c3aed">
+          With all my love,<br />
+          Joshua (TheJosh) 💝
+        </mj-text>
+
+      </mj-column>
+    </mj-section>
+
+    <!-- Bottom sparkle accent -->
+    <mj-section background-color="#6366f1" padding="16px 0 30px">
+      <mj-column>
+        <mj-text align="center" font-size="12px" color="#ffffffCC" padding="0">
+          Made with love 💝
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
